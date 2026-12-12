@@ -35,7 +35,7 @@
 
 - 从目录选择篇目，调整阅读字号。
 - 设置书名，以及目录中显示的笔记标题。
-- 从内置的 35 张图片中选择封面，或使用自己的图片。
+- 从内置的 35 张图片中选择封面，也可以上传图片或在笔记库中逐层打开文件夹选图。浏览其他文件夹时会保留当前封面。
 - 直接拖动封面图片，调整显示位置。
 
 ![内置封面图库：选择图片，预览封面，并拖动调整图片位置](docs/images/cover-gallery-v2.png)
@@ -158,6 +158,8 @@
 
 ### 日记会上传吗？
 
+回顾和书架只在你指定的来源文件夹中查找笔记。插件仅在你点复制时写入剪贴板。往图片排版画布粘贴时，只接收本次粘贴的纯文本，纯图片或空内容会保留原有选区。
+
 插件在本地读取笔记，不上传日记，不调用 AI，也不收集使用数据。笔记中已有的远程图片或嵌入内容，仍可能由 Obsidian 联网加载。详见 [隐私说明](PRIVACY.md)。
 
 ### 支持哪些设备？
@@ -168,7 +170,9 @@
 
 从 [最新发布页](https://github.com/Tangerine-Cat888/zhaohua-xishi/releases/latest) 下载 `main.js`、`manifest.json` 和 `styles.css`，放入笔记库的 `.obsidian/plugins/zhaohua-xishi/` 文件夹，再重新加载插件。升级时保留已有的 `data.json`。
 
-首次导出时，点击下载约 53 MB 的字体和图库，完成后可离线使用。程序随插件安装，不会从网络下载执行代码。也可下载发布页中的完整 ZIP，将其中 `zhaohua-xishi` 文件夹合并到插件目录。升级时保留 `data.json`、`export-photos/` 和 `export-fonts/`。
+社区市场只安装上面三个文件。首次导出时，点击下载约 53 MB 的字体和图库（`export-resources.zip`），完成后可离线使用。程序随插件安装，不会从网络下载执行代码。
+
+需要离线安装时，下载发布页中带版本号的 `zhaohua-xishi-版本号.zip`，将其中 `zhaohua-xishi` 文件夹合并到插件目录。升级时保留 `data.json`、`export-photos/` 和 `export-fonts/`。`SHA256SUMS.txt` 供手动核对下载文件，无需安装。
 
 ### 遇到问题在哪里反馈？
 
@@ -225,7 +229,7 @@ Open a cover to see photos and excerpts side by side. Drag the background to mov
 
 ![Built-in cover gallery with a live cover preview](docs/images/cover-gallery-v2.png)
 
-Choose an image from the built-in gallery, preview it, and drag to adjust its position. Screenshots use sample journal entries.
+Choose a built-in image, upload a photo, or browse vault folders one level at a time. Browsing keeps your current cover until you choose another image. Drag the preview to adjust its position. Screenshots use sample journal entries.
 
 ### Turn notes into images
 
@@ -285,7 +289,9 @@ For a file such as `Diary/2024/2024-01-17.md`, set the folder to `Diary`, use `Y
 
 For manual installation, download `main.js`, `manifest.json`, and `styles.css` from the [latest release](https://github.com/Tangerine-Cat888/zhaohua-xishi/releases/latest). Place them in `.obsidian/plugins/zhaohua-xishi/` and reload the plugin. Keep your existing `data.json` when upgrading.
 
-On first export, click to download approximately 53 MB of fonts and images from GitHub. They are then available offline. Executable code ships with the plugin, not the download. Alternatively, merge the complete ZIP package into your plugins folder. Preserve `data.json`, `export-photos/`, and `export-fonts/` when upgrading.
+The community installer downloads only those three files. On first export, click to download approximately 53 MB of fonts and images from GitHub (`export-resources.zip`). They are then available offline. All executable code ships with the plugin.
+
+For offline installation, merge the `zhaohua-xishi` folder from `zhaohua-xishi-<version>.zip` into your plugins folder. Preserve `data.json`, `export-photos/`, and `export-fonts/` when upgrading. Use `SHA256SUMS.txt` to check manual downloads. It requires no installation.
 
 ### Pricing
 
@@ -300,6 +306,8 @@ To purchase, open “激活 / 查看授权” in the command palette, click “�
 Activation is stored on the device and does not sync with your vault. Changing devices, clearing application data, or some reinstallations may require a replacement license.
 
 ### Privacy, compatibility, and support
+
+Reviews and books list notes only within your configured source folders. Clipboard writes happen only when you choose Copy. The image layout canvas accepts plain text from a paste event and keeps your selection if no text is available.
 
 The plugin reads notes locally. It does not upload journals, use AI, or collect usage data. Obsidian may still load remote images and embeds in your notes. See the [privacy policy](PRIVACY.md).
 

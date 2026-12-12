@@ -146,9 +146,11 @@
 
 随机回顾、往年今日、回顾记录、保存感想和回顾集管理永久免费。新版中的回顾筛选也免费。
 
-**永久会员 ¥39.9，一次购买，永久使用。** 包含书架阅读、图片导出和公众号排版，以及自定义字体、配色和模板。已购会员可直接使用新版书架。
+**永久会员 ¥19.9，一次购买，永久使用。** 包含书架阅读、图片导出和公众号排版，以及自定义字体、配色和模板。每份授权支持 3 台设备，每台设备单独激活。
 
-购买方式：在插件设置中找到“授权与支持”，添加作者微信 **qian_yu_sui**，发送本机申请码。收到授权码后，回到同一页面粘贴激活。
+原设备上已激活的永久会员升级后可继续使用，无须重新激活。**新签发的授权码需要插件 0.7.1 或更高版本。**
+
+购买时，在命令面板搜索“激活 / 查看授权”，点击“复制申请码”，将本机申请码私发给作者微信 **qian_yu_sui**。收到授权码后，回到同一页面粘贴激活。
 
 授权保存在本机，不随笔记库同步。换机、清空应用数据或部分重装操作后，可能需要联系作者重新签发。
 
@@ -289,7 +291,11 @@ On first export, click to download approximately 53 MB of fonts and images from 
 
 Random review, on-this-day review, review history, comments, and review-set management are permanently free.
 
-A lifetime membership costs **CNY 39.9** as a one-time purchase. It includes the bookshelf, image export, WeChat layout, custom templates, local feature updates and support. Existing members can use the redesigned bookshelf with their current license. To purchase, contact the author on WeChat at **qian_yu_sui** and send the device request code shown in plugin settings. Paste the returned license code into the same settings page to activate.
+A lifetime membership costs **CNY 19.9** as a one-time purchase. It includes the bookshelf, image export, WeChat layout, custom templates, local feature updates and support. Each license covers up to three devices, activated separately.
+
+Existing licenses stay active when you update the plugin on the same device. **Newly issued codes require plugin version 0.7.1 or later.**
+
+To purchase, open “激活 / 查看授权” in the command palette, click “复制申请码” and send the device request code privately to the author on WeChat at **qian_yu_sui**. Paste the returned license code into the same dialog to activate.
 
 Activation is stored on the device and does not sync with your vault. Changing devices, clearing application data, or some reinstallations may require a replacement license.
 

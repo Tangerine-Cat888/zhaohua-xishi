@@ -12,7 +12,7 @@ The bookshelf groups journals by month or notes by folder. Drag the covers to br
 
 ## Payment description
 
-Lifetime membership costs CNY 39.9 as a one-time purchase. It includes the bookshelf, image export, WeChat layout, custom templates, updates and support. Random review and reflections are free.
+Lifetime membership costs CNY 19.9 as a one-time purchase. It includes the bookshelf, image export, WeChat layout, custom templates, updates and support. Random review and reflections are free.
 
 ## 详情页
 

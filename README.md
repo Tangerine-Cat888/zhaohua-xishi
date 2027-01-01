@@ -31,8 +31,9 @@
 
 点开封面，照片、短笺和长文就排在同一面墙上。按住空白处可以拖动，按 Ctrl 滚动可以放大看图。点一张卡片读正文、写感想，按 Esc 就回到刚才的位置。
 
-![一本书里的照片和文字摘录，按篇目排列在照片墙上](docs/images/photo-wall-v070.jpg)
+![示例日记《三月看画记》打开照片墙右上角的排序菜单](docs/images/book-sort-v073.png)
 
+- 在照片墙右上角点「排序」，按日记日期、文件名称、创建时间或修改时间排列篇目。目录和方向键跟随同一顺序。没有可用日期时，菜单会隐藏「日记日期」。
 - 从目录选择篇目，调整阅读字号。
 - 设置书名，以及目录中显示的笔记标题。
 - 从内置的 35 张图片中选择封面，也可以上传图片或在笔记库中逐层打开文件夹选图。浏览其他文件夹时会保留当前封面。
@@ -219,13 +220,15 @@ These features are free. You can also add separate review sets for reading notes
 
 The optional paid bookshelf groups entries into books by month or subfolder. Choose an entry from the table of contents, adjust the font size, and customize book titles and covers. Choose from 35 bundled cover images or use your own, then drag the image to adjust its position.
 
+Use the sort button on the photo wall to order entries by journal date (when available), file name, creation time, or modification time. The table of contents and arrow keys follow the same order.
+
 Books are for reading inside Obsidian. Ebook and PDF export are not supported.
 
 ![Curved bookshelf with the selected book in the center](docs/images/bookshelf-v070.jpg)
 
 Open a cover to see photos and excerpts side by side. Drag the background to move around, or hold Ctrl and scroll to zoom. Select a card to read or write a reflection. Press Esc to return to the same spot.
 
-![Photos and excerpts from one book arranged on the wall](docs/images/photo-wall-v070.jpg)
+![The photo wall sort menu in a book of sample journal entries](docs/images/book-sort-v073.png)
 
 ![Built-in cover gallery with a live cover preview](docs/images/cover-gallery-v2.png)
 

@@ -2,13 +2,13 @@
 
 ## Short description
 
-Review past notes, browse journals by their covers, format WeChat articles, and export images or cards with callouts.
+Review past notes, sort entries on a photo wall, format WeChat articles, and export images or cards with callouts.
 
 ## Long description
 
 Revisit a random note or read what you wrote on this day in past years. Save a reflection to today's note with a link to the original. Reviews, history and filters are free.
 
-The bookshelf groups journals by month or notes by folder. Drag the covers to browse, or pick a book by title. Open a book to explore its entries on a wall of text and photos. Members can also export notes as images, lay out WeChat articles, and save their own templates. Both editors support nested callouts. Fonts and pictures for image export download on request and then work offline.
+The bookshelf groups journals by month or notes by folder. Drag the covers to browse, or pick a book by title. Sort the photo wall by journal date, file name, creation time, or modification time. The table of contents and arrow keys follow the same order. Members can also export notes as images, lay out WeChat articles, and save their own templates. Both editors support nested callouts. Fonts and pictures for image export download on request and then work offline.
 
 ## Payment description
 

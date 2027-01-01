@@ -1,9 +1,9 @@
 {
   "id": "zhaohua-xishi",
   "name": "Zhaohua Xishi",
-  "version": "0.7.2",
+  "version": "0.7.3",
   "minAppVersion": "1.7.2",
-  "description": "Review past notes, browse journals by their covers, format WeChat articles, and export images or cards with callouts.",
+  "description": "Review past notes, sort entries on a photo wall, format WeChat articles, and export images or cards with callouts.",
   "author": "Tangerine.Cat",
   "isDesktopOnly": false
 }
